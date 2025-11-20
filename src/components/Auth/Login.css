@@ -1,0 +1,200 @@
+.login-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    background-color: #ffffff;
+    padding: 20px;
+    font-family: Arial, sans-serif;
+}
+
+.login-card {
+    background: linear-gradient(0deg, #ffffff 85%, #ffffff 15%);
+    border-radius: 30px;
+    box-shadow: none;
+    width: 100%;
+    max-width: 400px;
+    border: 3px solid #38505C;
+}
+
+.login-logo {
+    text-align: center;
+    padding: 20px 20px 10px 20px ;
+    border-bottom: 3px solid #38505C;
+    width: 100%;
+}
+
+.logo-image {
+    width: 183px;
+    height: 36px;
+    margin-right: 150px;
+}
+
+.login-form {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    padding: 40px;
+}
+
+.form-group-1 {
+    display: flex;
+    flex-direction: column;
+}
+
+.login-input-1 {
+    padding: 0.75rem;
+    border-radius: 6px;
+    font-size: 1rem;
+
+    background-color: white;
+    color: #000000;
+    border: 2px solid #000000;
+}
+
+/*.login-input-1:focus {*/
+/*    outline: none;*/
+/*    border-color: #00D29D;*/
+/*}*/
+
+/*.login-input-1::placeholder {*/
+/*    color: #666;*/
+/*}*/
+
+.remember-me {
+    display: flex;
+    align-items: center;
+    margin: 10px 0;
+}
+
+.checkbox-label {
+    display: flex;
+    align-items: center;
+    cursor: pointer;
+    font-size: 14px;
+    color: #333;
+}
+
+.checkbox-input {
+    display: none;
+}
+
+.checkbox-custom {
+    width: 16px;
+    height: 16px;
+    border: 1px solid #d0d0d0;
+    border-radius: 2px;
+    margin-right: 8px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: white;
+}
+
+.checkbox-input:checked + .checkbox-custom {
+    background-color: #00D29D;
+    border-color: #00D29D;
+}
+
+.checkbox-input:checked + .checkbox-custom::after {
+    content: '✓';
+    color: white;
+    font-size: 12px;
+}
+
+.login-button {
+    padding: 12px;
+    background-color: #00D29D;
+    color: white;
+    border: none;
+    border-radius: 10px;
+    font-size: 16px;
+    cursor: pointer;
+    transition: background-color 0.2s;
+    box-shadow: 7px 11px 4px 0 rgba(19, 104, 83, 1);
+    margin-top: 10px;
+    min-width: 200px;
+    align-self: center;
+}
+
+.login-button:hover:not(:disabled) {
+    background-color: #00b386;
+}
+
+.login-button:disabled {
+    background-color: #cccccc;
+    cursor: not-allowed;
+}
+
+.auth-switch {
+    text-align: center;
+    margin-top: 20px;
+    font-size: 14px;
+    color: #666;
+}
+
+.auth-link {
+    color: #00D29D;
+    text-decoration: none;
+    margin-left: 5px;
+}
+
+.auth-link:hover {
+    text-decoration: underline;
+}
+
+.error-message {
+    color: #ff4444;
+    font-size: 14px;
+    text-align: center;
+    padding: 10px;
+    background-color: #ffe6e6;
+    border: 1px solid #ffcccc;
+    border-radius: 4px;
+}
+
+@media (max-width: 480px) {
+    .login-card {
+        padding: 30px 20px;
+        border: none;
+    }
+
+    .logo-image {
+        width: 160px;
+        height: auto;
+    }
+}
+
+.password-toggle {
+    position: absolute;
+    right: 12px;
+    top: 50%;
+    transform: translateY(-50%);
+    background: none;
+    border: none;
+    cursor: pointer;
+    padding: 5px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 24px;
+    height: 24px;
+}
+
+.password-toggle:hover {
+    opacity: 0.7;
+}
+
+.eye-icon {
+    width: 20px;
+    height: 20px;
+    object-fit: contain;
+}
+
+.password-group {
+    position: relative;
+}
+
+.password-input {
+    padding-right: 45px;
+}
